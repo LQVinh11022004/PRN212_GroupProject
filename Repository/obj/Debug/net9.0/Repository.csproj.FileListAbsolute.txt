@@ -1,0 +1,14 @@
+D:\PRN212_GroupProject\Repository\bin\Debug\net9.0\Repository.deps.json
+D:\PRN212_GroupProject\Repository\bin\Debug\net9.0\Repository.runtimeconfig.json
+D:\PRN212_GroupProject\Repository\bin\Debug\net9.0\Repository.dll
+D:\PRN212_GroupProject\Repository\bin\Debug\net9.0\Repository.pdb
+D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\Repository.csproj.AssemblyReference.cache
+D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\Repository.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\Repository.AssemblyInfoInputs.cache
+D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\Repository.AssemblyInfo.cs
+D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\Repository.csproj.CoreCompileInputs.cache
+D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\Repository.dll
+D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\refint\Repository.dll
+D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\Repository.pdb
+D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\Repository.genruntimeconfig.cache
+D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\ref\Repository.dll

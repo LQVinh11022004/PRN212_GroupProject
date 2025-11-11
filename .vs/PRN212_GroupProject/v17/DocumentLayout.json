@@ -1,0 +1,272 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PRN212_GroupProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{736578E5-BD67-4C7E-86B0-487E9240A6D6}|Repository\\Repository.csproj|d:\\prn212_groupproject\\repository\\entities\\evmarketcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736578E5-BD67-4C7E-86B0-487E9240A6D6}|Repository\\Repository.csproj|solutionrelative:repository\\entities\\evmarketcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{736578E5-BD67-4C7E-86B0-487E9240A6D6}|Repository\\Repository.csproj|d:\\prn212_groupproject\\repository\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736578E5-BD67-4C7E-86B0-487E9240A6D6}|Repository\\Repository.csproj|solutionrelative:repository\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{736578E5-BD67-4C7E-86B0-487E9240A6D6}|Repository\\Repository.csproj|d:\\prn212_groupproject\\repository\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736578E5-BD67-4C7E-86B0-487E9240A6D6}|Repository\\Repository.csproj|solutionrelative:repository\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{736578E5-BD67-4C7E-86B0-487E9240A6D6}|Repository\\Repository.csproj|d:\\prn212_groupproject\\repository\\entities\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736578E5-BD67-4C7E-86B0-487E9240A6D6}|Repository\\Repository.csproj|solutionrelative:repository\\entities\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{736578E5-BD67-4C7E-86B0-487E9240A6D6}|Repository\\Repository.csproj|d:\\prn212_groupproject\\repository\\entities\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736578E5-BD67-4C7E-86B0-487E9240A6D6}|Repository\\Repository.csproj|solutionrelative:repository\\entities\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{736578E5-BD67-4C7E-86B0-487E9240A6D6}|Repository\\Repository.csproj|d:\\prn212_groupproject\\repository\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736578E5-BD67-4C7E-86B0-487E9240A6D6}|Repository\\Repository.csproj|solutionrelative:repository\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{736578E5-BD67-4C7E-86B0-487E9240A6D6}|Repository\\Repository.csproj|d:\\prn212_groupproject\\repository\\entities\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736578E5-BD67-4C7E-86B0-487E9240A6D6}|Repository\\Repository.csproj|solutionrelative:repository\\entities\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA481AFA-8A5F-4C50-A2E0-60A00CB8C2DD}|PRN212_GroupProject\\PRN212_GroupProject.csproj|d:\\prn212_groupproject\\prn212_groupproject\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EA481AFA-8A5F-4C50-A2E0-60A00CB8C2DD}|PRN212_GroupProject\\PRN212_GroupProject.csproj|solutionrelative:prn212_groupproject\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA481AFA-8A5F-4C50-A2E0-60A00CB8C2DD}|PRN212_GroupProject\\PRN212_GroupProject.csproj|d:\\prn212_groupproject\\prn212_groupproject\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EA481AFA-8A5F-4C50-A2E0-60A00CB8C2DD}|PRN212_GroupProject\\PRN212_GroupProject.csproj|solutionrelative:prn212_groupproject\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA481AFA-8A5F-4C50-A2E0-60A00CB8C2DD}|PRN212_GroupProject\\PRN212_GroupProject.csproj|d:\\prn212_groupproject\\prn212_groupproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EA481AFA-8A5F-4C50-A2E0-60A00CB8C2DD}|PRN212_GroupProject\\PRN212_GroupProject.csproj|solutionrelative:prn212_groupproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA481AFA-8A5F-4C50-A2E0-60A00CB8C2DD}|PRN212_GroupProject\\PRN212_GroupProject.csproj|d:\\prn212_groupproject\\prn212_groupproject\\prn212_groupproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EA481AFA-8A5F-4C50-A2E0-60A00CB8C2DD}|PRN212_GroupProject\\PRN212_GroupProject.csproj|solutionrelative:prn212_groupproject\\prn212_groupproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F220A06-E74C-4F86-8DCF-B087ABB47F40}|Service\\Service.csproj|d:\\prn212_groupproject\\service\\service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4F220A06-E74C-4F86-8DCF-B087ABB47F40}|Service\\Service.csproj|solutionrelative:service\\service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{736578E5-BD67-4C7E-86B0-487E9240A6D6}|Repository\\Repository.csproj|d:\\prn212_groupproject\\repository\\repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{736578E5-BD67-4C7E-86B0-487E9240A6D6}|Repository\\Repository.csproj|solutionrelative:repository\\repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA481AFA-8A5F-4C50-A2E0-60A00CB8C2DD}|PRN212_GroupProject\\PRN212_GroupProject.csproj|d:\\prn212_groupproject\\prn212_groupproject\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EA481AFA-8A5F-4C50-A2E0-60A00CB8C2DD}|PRN212_GroupProject\\PRN212_GroupProject.csproj|solutionrelative:prn212_groupproject\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA481AFA-8A5F-4C50-A2E0-60A00CB8C2DD}|PRN212_GroupProject\\PRN212_GroupProject.csproj|d:\\prn212_groupproject\\prn212_groupproject\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA481AFA-8A5F-4C50-A2E0-60A00CB8C2DD}|PRN212_GroupProject\\PRN212_GroupProject.csproj|solutionrelative:prn212_groupproject\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\PRN212_GroupProject\\Repository\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Repository\\Entities\\User.cs",
+              "ToolTip": "D:\\PRN212_GroupProject\\Repository\\Entities\\User.cs",
+              "RelativeToolTip": "Repository\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:26:22.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "D:\\PRN212_GroupProject\\Repository\\Entities\\Transaction.cs",
+              "RelativeDocumentMoniker": "Repository\\Entities\\Transaction.cs",
+              "ToolTip": "D:\\PRN212_GroupProject\\Repository\\Entities\\Transaction.cs",
+              "RelativeToolTip": "Repository\\Entities\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:26:21.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EvmarketContext.cs",
+              "DocumentMoniker": "D:\\PRN212_GroupProject\\Repository\\Entities\\EvmarketContext.cs",
+              "RelativeDocumentMoniker": "Repository\\Entities\\EvmarketContext.cs",
+              "ToolTip": "D:\\PRN212_GroupProject\\Repository\\Entities\\EvmarketContext.cs",
+              "RelativeToolTip": "Repository\\Entities\\EvmarketContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:25:25.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Review.cs",
+              "DocumentMoniker": "D:\\PRN212_GroupProject\\Repository\\Entities\\Review.cs",
+              "RelativeDocumentMoniker": "Repository\\Entities\\Review.cs",
+              "ToolTip": "D:\\PRN212_GroupProject\\Repository\\Entities\\Review.cs",
+              "RelativeToolTip": "Repository\\Entities\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:26:21.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Post.cs",
+              "DocumentMoniker": "D:\\PRN212_GroupProject\\Repository\\Entities\\Post.cs",
+              "RelativeDocumentMoniker": "Repository\\Entities\\Post.cs",
+              "ToolTip": "D:\\PRN212_GroupProject\\Repository\\Entities\\Post.cs",
+              "RelativeToolTip": "Repository\\Entities\\Post.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:26:20.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "D:\\PRN212_GroupProject\\Repository\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "Repository\\Entities\\Payment.cs",
+              "ToolTip": "D:\\PRN212_GroupProject\\Repository\\Entities\\Payment.cs",
+              "RelativeToolTip": "Repository\\Entities\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:26:19.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Image.cs",
+              "DocumentMoniker": "D:\\PRN212_GroupProject\\Repository\\Entities\\Image.cs",
+              "RelativeDocumentMoniker": "Repository\\Entities\\Image.cs",
+              "ToolTip": "D:\\PRN212_GroupProject\\Repository\\Entities\\Image.cs",
+              "RelativeToolTip": "Repository\\Entities\\Image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:26:19.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\PRN212_GroupProject\\PRN212_GroupProject\\App.xaml",
+              "RelativeDocumentMoniker": "PRN212_GroupProject\\App.xaml",
+              "ToolTip": "D:\\PRN212_GroupProject\\PRN212_GroupProject\\App.xaml",
+              "RelativeToolTip": "PRN212_GroupProject\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-11T09:23:18.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "D:\\PRN212_GroupProject\\PRN212_GroupProject\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "PRN212_GroupProject\\LoginWindow.xaml",
+              "ToolTip": "D:\\PRN212_GroupProject\\PRN212_GroupProject\\LoginWindow.xaml",
+              "RelativeToolTip": "PRN212_GroupProject\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-11T09:23:17.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\PRN212_GroupProject\\PRN212_GroupProject\\appsettings.json",
+              "RelativeDocumentMoniker": "PRN212_GroupProject\\appsettings.json",
+              "ToolTip": "D:\\PRN212_GroupProject\\PRN212_GroupProject\\appsettings.json",
+              "RelativeToolTip": "PRN212_GroupProject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-11T09:22:18.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Service",
+              "DocumentMoniker": "D:\\PRN212_GroupProject\\Service\\Service.csproj",
+              "RelativeDocumentMoniker": "Service\\Service.csproj",
+              "ToolTip": "D:\\PRN212_GroupProject\\Service\\Service.csproj",
+              "RelativeToolTip": "Service\\Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-11T09:21:55.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PRN212_GroupProject",
+              "DocumentMoniker": "D:\\PRN212_GroupProject\\PRN212_GroupProject\\PRN212_GroupProject.csproj",
+              "RelativeDocumentMoniker": "PRN212_GroupProject\\PRN212_GroupProject.csproj",
+              "ToolTip": "D:\\PRN212_GroupProject\\PRN212_GroupProject\\PRN212_GroupProject.csproj",
+              "RelativeToolTip": "PRN212_GroupProject\\PRN212_GroupProject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-11T09:21:42.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Repository",
+              "DocumentMoniker": "D:\\PRN212_GroupProject\\Repository\\Repository.csproj",
+              "RelativeDocumentMoniker": "Repository\\Repository.csproj",
+              "ToolTip": "D:\\PRN212_GroupProject\\Repository\\Repository.csproj",
+              "RelativeToolTip": "Repository\\Repository.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-11T09:20:17.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\PRN212_GroupProject\\PRN212_GroupProject\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PRN212_GroupProject\\MainWindow.xaml",
+              "ToolTip": "D:\\PRN212_GroupProject\\PRN212_GroupProject\\MainWindow.xaml",
+              "RelativeToolTip": "PRN212_GroupProject\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-11T09:19:35.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\PRN212_GroupProject\\PRN212_GroupProject\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PRN212_GroupProject\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\PRN212_GroupProject\\PRN212_GroupProject\\MainWindow.xaml.cs",
+              "RelativeToolTip": "PRN212_GroupProject\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:19:34.088Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

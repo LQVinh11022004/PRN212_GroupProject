@@ -1,0 +1,11 @@
+D:\PRN212_GroupProject\Service\bin\Debug\net9.0\Service.deps.json
+D:\PRN212_GroupProject\Service\bin\Debug\net9.0\Service.dll
+D:\PRN212_GroupProject\Service\bin\Debug\net9.0\Service.pdb
+D:\PRN212_GroupProject\Service\obj\Debug\net9.0\Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRN212_GroupProject\Service\obj\Debug\net9.0\Service.AssemblyInfoInputs.cache
+D:\PRN212_GroupProject\Service\obj\Debug\net9.0\Service.AssemblyInfo.cs
+D:\PRN212_GroupProject\Service\obj\Debug\net9.0\Service.csproj.CoreCompileInputs.cache
+D:\PRN212_GroupProject\Service\obj\Debug\net9.0\Service.dll
+D:\PRN212_GroupProject\Service\obj\Debug\net9.0\refint\Service.dll
+D:\PRN212_GroupProject\Service\obj\Debug\net9.0\Service.pdb
+D:\PRN212_GroupProject\Service\obj\Debug\net9.0\ref\Service.dll
