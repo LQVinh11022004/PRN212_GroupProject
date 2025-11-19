@@ -5,8 +5,155 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:PRN212_GroupProject"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
+        FontFamily="Arial" FontSize="26"
+        Background="#FFEEF7FF"
+        Title="EVMarket - Cho xe dien cu" Height="750" Width="1200"
+        WindowStartupLocation="CenterScreen">
+    <Window.Resources>
+        <BooleanToVisibilityConverter x:Key="BoolToVis"/>
+    </Window.Resources>
 
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- HEADER -->
+        <Border Background="#FF003366" Grid.Row="0">
+            <Grid Margin="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <TextBlock Text="EVMarket" Foreground="White" FontSize="32" FontWeight="Bold"/>
+                    <TextBlock Text=" - " Foreground="White" FontSize="28" Margin="10,0"/>
+                    <TextBlock Text="{Binding Source={x:Static local:CurrentUser.Instance}, Path=FullName}"
+                               Foreground="#FFFFD700" FontSize="24" FontWeight="Bold"/>
+                    <TextBlock Text=" (" Foreground="White" FontSize="24"/>
+                    <TextBlock Text="{Binding Source={x:Static local:CurrentUser.Instance}, Path=Role}"
+                               Foreground="#FF90EE90" FontSize="24"/>
+                    <TextBlock Text=")" Foreground="White" FontSize="24"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Grid.Column="1">
+                    <Button Content="Ho so" Click="OpenProfile_Click"
+                            VerticalAlignment="Center" Padding="15,5" Margin="0,0,10,0"
+                            Background="#FF3498DB" Foreground="White" FontWeight="Bold"/>
+                    <Button Content="Dang xuat" Click="Logout_Click"
+                            VerticalAlignment="Center" Padding="15,5"
+                            Background="#FFCC0000" Foreground="White" FontWeight="Bold"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- STATISTICS CARDS -->
+        <Grid Grid.Row="1" Margin="15,15,15,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="10"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="10"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="10"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Border Grid.Column="0" Background="#3498DB" CornerRadius="8" Padding="20">
+                <StackPanel>
+                    <TextBlock Text="Tin dang" FontSize="16" Foreground="White" Margin="0,0,0,8"/>
+                    <TextBlock x:Name="txtTotalPosts" Text="0" FontSize="36" FontWeight="Bold" Foreground="White"/>
+                    <TextBlock x:Name="txtActivePosts" Text="Dang ban: 0" FontSize="13" Foreground="White" Margin="0,5,0,0"/>
+                </StackPanel>
+            </Border>
+
+            <Border Grid.Column="2" Background="#27AE60" CornerRadius="8" Padding="20">
+                <StackPanel>
+                    <TextBlock Text="Da mua" FontSize="16" Foreground="White" Margin="0,0,0,8"/>
+                    <TextBlock x:Name="txtTotalBought" Text="0" FontSize="36" FontWeight="Bold" Foreground="White"/>
+                </StackPanel>
+            </Border>
+
+            <Border Grid.Column="4" Background="#E67E22" CornerRadius="8" Padding="20">
+                <StackPanel>
+                    <TextBlock Text="Da ban" FontSize="16" Foreground="White" Margin="0,0,0,8"/>
+                    <TextBlock x:Name="txtTotalSold" Text="0" FontSize="36" FontWeight="Bold" Foreground="White"/>
+                </StackPanel>
+            </Border>
+
+            <Border Grid.Column="6" Background="#9B59B6" CornerRadius="8" Padding="20">
+                <StackPanel>
+                    <TextBlock Text="Danh gia" FontSize="16" Foreground="White" Margin="0,0,0,8"/>
+                    <TextBlock x:Name="txtAvgRating" Text="0.0" FontSize="36" FontWeight="Bold" Foreground="White"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+
+        <!-- MAIN MENU -->
+        <Grid Grid.Row="2" Margin="15">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Grid.Row="0" Text="Menu chuc nang" FontSize="24" FontWeight="Bold" Margin="0,15,0,15"/>
+
+            <UniformGrid Grid.Row="1" Columns="3" Rows="2">
+                <!-- Dang tin -->
+                <Button Click="CreatePost_Click" Margin="5" Background="White" BorderBrush="#E0E0E0" BorderThickness="2">
+                    <StackPanel>
+                        <TextBlock Text="📝" FontSize="64" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+                        <TextBlock Text="Dang tin ban" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center"/>
+                        <TextBlock Text="Dang tin ban xe/pin" FontSize="14" Foreground="Gray" HorizontalAlignment="Center" Margin="0,5,0,10"/>
+                    </StackPanel>
+                </Button>
+
+                <!-- Tim kiem -->
+                <Button Click="Search_Click" Margin="5" Background="White" BorderBrush="#E0E0E0" BorderThickness="2">
+                    <StackPanel>
+                        <TextBlock Text="🔍" FontSize="64" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+                        <TextBlock Text="Tim kiem" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center"/>
+                        <TextBlock Text="Tim xe/pin phu hop" FontSize="14" Foreground="Gray" HorizontalAlignment="Center" Margin="0,5,0,10"/>
+                    </StackPanel>
+                </Button>
+
+                <!-- Tin cua toi -->
+                <Button Click="MyPosts_Click" Margin="5" Background="White" BorderBrush="#E0E0E0" BorderThickness="2">
+                    <StackPanel>
+                        <TextBlock Text="📋" FontSize="64" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+                        <TextBlock Text="Tin cua toi" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center"/>
+                        <TextBlock Text="Quan ly tin dang" FontSize="14" Foreground="Gray" HorizontalAlignment="Center" Margin="0,5,0,10"/>
+                    </StackPanel>
+                </Button>
+
+                <!-- Lich su giao dich -->
+                <Button Click="Transactions_Click" Margin="5" Background="White" BorderBrush="#E0E0E0" BorderThickness="2">
+                    <StackPanel>
+                        <TextBlock Text="📜" FontSize="64" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+                        <TextBlock Text="Lich su giao dich" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center"/>
+                        <TextBlock Text="Xem giao dich cua ban" FontSize="14" Foreground="Gray" HorizontalAlignment="Center" Margin="0,5,0,10"/>
+                    </StackPanel>
+                </Button>
+
+                <!-- Danh gia -->
+                <Button Click="Reviews_Click" Margin="5" Background="White" BorderBrush="#E0E0E0" BorderThickness="2">
+                    <StackPanel>
+                        <TextBlock Text="⭐" FontSize="64" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+                        <TextBlock Text="Danh gia" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center"/>
+                        <TextBlock Text="Xem danh gia cua ban" FontSize="14" Foreground="Gray" HorizontalAlignment="Center" Margin="0,5,0,10"/>
+                    </StackPanel>
+                </Button>
+
+                <!-- Ho tro -->
+                <Button Click="Help_Click" Margin="5" Background="White" BorderBrush="#E0E0E0" BorderThickness="2">
+                    <StackPanel>
+                        <TextBlock Text="❓" FontSize="64" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+                        <TextBlock Text="Ho tro" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center"/>
+                        <TextBlock Text="Huong dan su dung" FontSize="14" Foreground="Gray" HorizontalAlignment="Center" Margin="0,5,0,10"/>
+                    </StackPanel>
+                </Button>
+            </UniformGrid>
+        </Grid>
     </Grid>
 </Window>

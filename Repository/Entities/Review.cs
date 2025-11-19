@@ -20,4 +20,6 @@ public partial class Review
     public DateTime? CreatedAt { get; set; }
 
     public virtual Transaction Trans { get; set; } = null!;
+    public virtual User FromUser { get; set; } = null!;
+    public virtual User ToUser { get; set; } = null!;
 }

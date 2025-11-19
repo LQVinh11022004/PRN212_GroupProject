@@ -5,8 +5,37 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:PRN212_GroupProject"
         mc:Ignorable="d"
-        Title="LoginWindow" Height="450" Width="800">
-    <Grid>
-        
-    </Grid>
+        FontFamily="Arial"
+       FontSize="26"
+       Background="#FFEEF7FF"
+       Title="Login Window - SU 2025" Height="400" Width="700"
+       WindowStartupLocation="CenterScreen">
+
+
+    <Window.Resources>
+        <Style TargetType="Label">
+            <Setter Property="FontFamily" Value="Tahoma"/>
+            <Setter Property="FontSize" Value="24"/>
+            <Setter Property="Foreground" Value="#FF6B705C"/>
+        </Style>
+
+        <Style TargetType="TextBox">
+            <Setter Property="Height" Value="32"/>
+            <Setter Property="Background" Value="#FFFFF8EB"/>
+        </Style>
+
+        <Style TargetType="Button">
+            <Setter Property="Padding" Value="10"/>
+            <Setter Property="Background" Value="#FF003366"/>
+            <Setter Property="Foreground" Value="#FFFFFFFF"/>
+        </Style>
+    </Window.Resources>
+
+    <StackPanel>
+        <Label Content="Email:"/>
+        <TextBox x:Name="txtEmail"/>
+        <Label Content="Password:"/>
+        <PasswordBox x:Name="txtPassword"/>
+        <Button Content="Login" x:Name='Login' Click="Login_Click"/>
+    </StackPanel>
 </Window>

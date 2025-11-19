@@ -1,0 +1,299 @@
+﻿<Window x:Class="PRN212_GroupProject.Dashboard"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PRN212_GroupProject"
+        mc:Ignorable="d"
+        Title="Admin - Quản trị hệ thống" Height="750" Width="1200"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F7FA">
+
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0" Background="#2C3E50" CornerRadius="8" Padding="15" Margin="0,0,0,15">
+            <Grid>
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="EVMarket - Quản trị viên" FontSize="20" FontWeight="Bold" 
+                       Foreground="White" VerticalAlignment="Center"/>
+                    <TextBlock x:Name="lblAdminName" Margin="20,0" FontSize="16" 
+                       Foreground="#BDC3C7" VerticalAlignment="Center"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <Button Content="🔄 Làm mới" Click="RefreshData_Click" 
+                    Background="#3498DB" Foreground="White" 
+                    Width="110" Height="35" Margin="0,0,10,0"
+                    FontWeight="Bold" Cursor="Hand"/>
+                    <Button Content="🚪 Đăng xuất" Click="Logout_Click" 
+                    Background="#E74C3C" Foreground="White" 
+                    Width="120" Height="35"
+                    FontWeight="Bold" Cursor="Hand"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- TabControl -->
+        <TabControl Grid.Row="1" Background="White" BorderBrush="#E0E0E0">
+
+            <!-- TAB 1: Người dùng -->
+            <TabItem Header="👥 Người dùng" FontSize="14">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- Filter -->
+                    <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+                        <TextBlock Text="Lọc:" VerticalAlignment="Center" Margin="0,0,10,0" FontWeight="Bold"/>
+                        <ComboBox x:Name="cboUserFilter" Width="150" SelectionChanged="UserFilter_Changed">
+                            <ComboBoxItem Content="Tất cả" IsSelected="True"/>
+                            <ComboBoxItem Content="Admin"/>
+                            <ComboBoxItem Content="Member"/>
+                            <ComboBoxItem Content="Locked"/>
+                        </ComboBox>
+                    </StackPanel>
+
+                    <DataGrid Grid.Row="1" x:Name="dgUsers" AutoGenerateColumns="False" 
+                              CanUserAddRows="False" Background="White" RowHeight="45"
+                              GridLinesVisibility="Horizontal" BorderBrush="#E0E0E0">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="ID" Binding="{Binding UserId}" Width="50"/>
+                            <DataGridTextColumn Header="Email" Binding="{Binding Email}" Width="220"/>
+                            <DataGridTextColumn Header="Họ tên" Binding="{Binding FullName}" Width="180"/>
+                            <DataGridTextColumn Header="SĐT" Binding="{Binding Phone}" Width="120"/>
+                            <DataGridTextColumn Header="Vai trò" Binding="{Binding Role}" Width="100"/>
+                            <DataGridTextColumn Header="Ngày tạo" Binding="{Binding CreatedAt, StringFormat=dd/MM/yyyy}" Width="110"/>
+
+                            <DataGridTemplateColumn Header="Hành động" Width="*">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                                            <Button Content="→ Admin" Click="SetAdmin_Click"
+                                                    Background="#27AE60" Foreground="White" 
+                                                    Width="80" Height="30" Margin="3" FontSize="12"/>
+                                            <Button Content="→ Member" Click="SetMember_Click"
+                                                    Background="#3498DB" Foreground="White" 
+                                                    Width="85" Height="30" Margin="3" FontSize="12"/>
+                                            <Button Content="🔒 Khóa" Click="LockUser_Click"
+                                                    Background="#E74C3C" Foreground="White" 
+                                                    Width="75" Height="30" Margin="3" FontSize="12"/>
+                                        </StackPanel>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </TabItem>
+
+            <!-- TAB 2: Tin đăng -->
+            <TabItem Header="📋 Tin đăng" FontSize="14">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- Filter & Actions -->
+                    <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+                        <TextBlock Text="Lọc:" VerticalAlignment="Center" Margin="0,0,10,0" FontWeight="Bold"/>
+                        <ComboBox x:Name="cboPostFilter" Width="150" SelectionChanged="PostFilter_Changed">
+                            <ComboBoxItem Content="Tất cả" IsSelected="True"/>
+                            <ComboBoxItem Content="Đang bán"/>
+                            <ComboBoxItem Content="Đã bán"/>
+                            <ComboBoxItem Content="Ẩn"/>
+                        </ComboBox>
+                    </StackPanel>
+
+                    <DataGrid Grid.Row="1" x:Name="dgPosts" AutoGenerateColumns="False" 
+                              CanUserAddRows="False" RowHeight="50">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="ID" Binding="{Binding PostId}" Width="50"/>
+                            <DataGridTextColumn Header="Tiêu đề" Binding="{Binding Title}" Width="280"/>
+                            <DataGridTextColumn Header="Người bán" Binding="{Binding User.FullName}" Width="140"/>
+                            <DataGridTextColumn Header="Giá" Binding="{Binding Price, StringFormat={}{0:N0} ₫}" Width="120"/>
+                            <DataGridTextColumn Header="Loại" Binding="{Binding ItemType}" Width="70"/>
+                            <DataGridTextColumn Header="Trạng thái" Binding="{Binding Status}" Width="100"/>
+
+                            <DataGridTemplateColumn Header="Hành động" Width="*">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                                            <Button Content="Ẩn" Click="HidePost_Click"
+                                                    Background="#F39C12" Foreground="White" 
+                                                    Width="60" Height="30" Margin="3" FontSize="12"/>
+                                            <Button Content="Mở" Click="ShowPost_Click"
+                                                    Background="#27AE60" Foreground="White" 
+                                                    Width="60" Height="30" Margin="3" FontSize="12"/>
+                                            <Button Content="Xóa" Click="DeletePost_Click"
+                                                    Background="#E74C3C" Foreground="White" 
+                                                    Width="60" Height="30" Margin="3" FontSize="12"/>
+                                        </StackPanel>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </TabItem>
+
+            <!-- TAB 3: Giao dịch -->
+            <TabItem Header="💰 Giao dịch" FontSize="14">
+                <Grid Margin="10">
+                    <DataGrid x:Name="dgTransactions" AutoGenerateColumns="False" 
+                              CanUserAddRows="False" RowHeight="50">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="ID" Binding="{Binding TransId}" Width="50"/>
+                            <DataGridTextColumn Header="Tin đăng" Binding="{Binding Post.Title}" Width="230"/>
+                            <DataGridTextColumn Header="Người mua" Binding="{Binding Buyer.FullName}" Width="140"/>
+                            <DataGridTextColumn Header="Người bán" Binding="{Binding Seller.FullName}" Width="140"/>
+                            <DataGridTextColumn Header="Giá cuối" Binding="{Binding FinalPrice, StringFormat={}{0:N0} ₫}" Width="120"/>
+                            <DataGridTextColumn Header="Trạng thái" Binding="{Binding Status}" Width="120"/>
+                            <DataGridTextColumn Header="Ngày" Binding="{Binding CreatedAt, StringFormat=dd/MM/yyyy HH:mm}" Width="*"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </TabItem>
+
+            <!-- TAB 4: Thanh toán -->
+            <TabItem Header="💳 Thanh toán" FontSize="14">
+                <Grid Margin="10">
+                    <DataGrid x:Name="dgPayments" AutoGenerateColumns="False" 
+                              CanUserAddRows="False" RowHeight="50">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="ID" Binding="{Binding PaymentId}" Width="50"/>
+                            <DataGridTextColumn Header="Giao dịch" Binding="{Binding TransId}" Width="90"/>
+                            <DataGridTextColumn Header="Số tiền" Binding="{Binding Amount, StringFormat={}{0:N0} ₫}" Width="130"/>
+                            <DataGridTextColumn Header="Phương thức" Binding="{Binding Method}" Width="140"/>
+                            <DataGridTextColumn Header="Trạng thái" Binding="{Binding Status}" Width="140"/>
+                            <DataGridTextColumn Header="Ngày thanh toán" Binding="{Binding PaidAt, StringFormat=dd/MM/yyyy HH:mm}" Width="*"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </TabItem>
+
+            <!-- TAB 5: Thống kê -->
+            <TabItem Header="📊 Thống kê" FontSize="14">
+                <ScrollViewer>
+                    <Grid Margin="20">
+                        <StackPanel>
+                            <TextBlock Text="Báo cáo tổng quan" FontSize="22" FontWeight="Bold" Margin="0,0,0,25"/>
+
+                            <!-- Row 1: Users -->
+                            <Border Background="#3498DB" CornerRadius="8" Padding="20" Margin="0,0,0,15">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="*"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <StackPanel Grid.Column="0">
+                                        <TextBlock Text="👥 Tổng Users" FontSize="13" Foreground="White" Margin="0,0,0,8"/>
+                                        <TextBlock x:Name="txtStatUsers" Text="0" FontSize="28" FontWeight="Bold" Foreground="White"/>
+                                    </StackPanel>
+
+                                    <StackPanel Grid.Column="1">
+                                        <TextBlock Text="👑 Admin" FontSize="13" Foreground="White" Margin="0,0,0,8"/>
+                                        <TextBlock x:Name="txtStatAdmins" Text="0" FontSize="28" FontWeight="Bold" Foreground="White"/>
+                                    </StackPanel>
+
+                                    <StackPanel Grid.Column="2">
+                                        <TextBlock Text="👤 Member" FontSize="13" Foreground="White" Margin="0,0,0,8"/>
+                                        <TextBlock x:Name="txtStatMembers" Text="0" FontSize="28" FontWeight="Bold" Foreground="White"/>
+                                    </StackPanel>
+
+                                    <StackPanel Grid.Column="3">
+                                        <TextBlock Text="🔒 Locked" FontSize="13" Foreground="White" Margin="0,0,0,8"/>
+                                        <TextBlock x:Name="txtStatLocked" Text="0" FontSize="28" FontWeight="Bold" Foreground="White"/>
+                                    </StackPanel>
+                                </Grid>
+                            </Border>
+
+                            <!-- Row 2: Posts -->
+                            <Border Background="#27AE60" CornerRadius="8" Padding="20" Margin="0,0,0,15">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="*"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <StackPanel Grid.Column="0">
+                                        <TextBlock Text="📋 Tổng tin đăng" FontSize="13" Foreground="White" Margin="0,0,0,8"/>
+                                        <TextBlock x:Name="txtStatPosts" Text="0" FontSize="28" FontWeight="Bold" Foreground="White"/>
+                                    </StackPanel>
+
+                                    <StackPanel Grid.Column="1">
+                                        <TextBlock Text="✅ Đang bán" FontSize="13" Foreground="White" Margin="0,0,0,8"/>
+                                        <TextBlock x:Name="txtStatActivePosts" Text="0" FontSize="28" FontWeight="Bold" Foreground="White"/>
+                                    </StackPanel>
+
+                                    <StackPanel Grid.Column="2">
+                                        <TextBlock Text="💰 Đã bán" FontSize="13" Foreground="White" Margin="0,0,0,8"/>
+                                        <TextBlock x:Name="txtStatSoldPosts" Text="0" FontSize="28" FontWeight="Bold" Foreground="White"/>
+                                    </StackPanel>
+                                </Grid>
+                            </Border>
+
+                            <!-- Row 3: Transactions -->
+                            <Border Background="#9B59B6" CornerRadius="8" Padding="20" Margin="0,0,0,15">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="*"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <StackPanel Grid.Column="0">
+                                        <TextBlock Text="🔄 Tổng giao dịch" FontSize="13" Foreground="White" Margin="0,0,0,8"/>
+                                        <TextBlock x:Name="txtStatTransactions" Text="0" FontSize="28" FontWeight="Bold" Foreground="White"/>
+                                    </StackPanel>
+
+                                    <StackPanel Grid.Column="1">
+                                        <TextBlock Text="✔️ Hoàn tất" FontSize="13" Foreground="White" Margin="0,0,0,8"/>
+                                        <TextBlock x:Name="txtStatCompleted" Text="0" FontSize="28" FontWeight="Bold" Foreground="White"/>
+                                    </StackPanel>
+
+                                    <StackPanel Grid.Column="2">
+                                        <TextBlock Text="⏳ Đang xử lý" FontSize="13" Foreground="White" Margin="0,0,0,8"/>
+                                        <TextBlock x:Name="txtStatProcessing" Text="0" FontSize="28" FontWeight="Bold" Foreground="White"/>
+                                    </StackPanel>
+                                </Grid>
+                            </Border>
+
+                            <!-- Row 4: Revenue -->
+                            <Border Background="#E67E22" CornerRadius="8" Padding="20" Margin="0,0,0,15">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="2*"/>
+                                        <ColumnDefinition Width="*"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <StackPanel Grid.Column="0">
+                                        <TextBlock Text="💵 Tổng doanh thu" FontSize="14" Foreground="White" Margin="0,0,0,10"/>
+                                        <TextBlock x:Name="txtStatRevenue" Text="0 ₫" FontSize="32" FontWeight="Bold" Foreground="White"/>
+                                    </StackPanel>
+
+                                    <StackPanel Grid.Column="1">
+                                        <TextBlock Text="💳 Đã thanh toán" FontSize="13" Foreground="White" Margin="0,0,0,8"/>
+                                        <TextBlock x:Name="txtStatPaid" Text="0" FontSize="28" FontWeight="Bold" Foreground="White"/>
+                                    </StackPanel>
+                                </Grid>
+                            </Border>
+
+                        </StackPanel>
+                    </Grid>
+                </ScrollViewer>
+            </TabItem>
+
+        </TabControl>
+    </Grid>
+</Window>

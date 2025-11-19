@@ -1,0 +1,96 @@
+﻿<Window x:Class="PRN212_GroupProject.EditPostWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PRN212_GroupProject"
+        mc:Ignorable="d"
+        Title="Sua tin dang" Height="600" Width="700"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F7FA">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <TextBlock Grid.Row="0" Text="✏️ Sua tin dang" FontSize="24" FontWeight="Bold" Margin="0,0,0,20"/>
+
+        <!-- Form -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <!-- Tieu de -->
+                <Border Background="White" CornerRadius="5" Padding="15" Margin="0,0,0,15">
+                    <StackPanel>
+                        <TextBlock Text="Tieu de *" FontWeight="Bold" Margin="0,0,0,5"/>
+                        <TextBox x:Name="txtTitle" Height="40" FontSize="14" Padding="10"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Loai -->
+                <Border Background="White" CornerRadius="5" Padding="15" Margin="0,0,0,15">
+                    <StackPanel>
+                        <TextBlock Text="Loai *" FontWeight="Bold" Margin="0,0,0,5"/>
+                        <ComboBox x:Name="cboItemType" Height="40" FontSize="14" IsEnabled="False">
+                            <ComboBoxItem Content="Xe"/>
+                            <ComboBoxItem Content="Pin"/>
+                        </ComboBox>
+                        <TextBlock Text="Loai khong the thay doi" FontSize="11" Foreground="Gray" Margin="0,3,0,0"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Gia -->
+                <Border Background="White" CornerRadius="5" Padding="15" Margin="0,0,0,15">
+                    <StackPanel>
+                        <TextBlock Text="Gia *" FontWeight="Bold" Margin="0,0,0,5"/>
+                        <TextBox x:Name="txtPrice" Height="40" FontSize="14" Padding="10"/>
+                        <TextBlock Text="Nhap so tien (VND)" FontSize="11" Foreground="Gray" Margin="0,3,0,0"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Mo ta -->
+                <Border Background="White" CornerRadius="5" Padding="15" Margin="0,0,0,15">
+                    <StackPanel>
+                        <TextBlock Text="Mo ta" FontWeight="Bold" Margin="0,0,0,5"/>
+                        <TextBox x:Name="txtDescription" Height="120" FontSize="14" Padding="10" 
+                                 TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Status -->
+                <Border Background="White" CornerRadius="5" Padding="15" Margin="0,0,0,15">
+                    <StackPanel>
+                        <TextBlock Text="Trang thai" FontWeight="Bold" Margin="0,0,0,5"/>
+                        <ComboBox x:Name="cboStatus" Height="40" FontSize="14">
+                            <ComboBoxItem Content="Dang ban"/>
+                            <ComboBoxItem Content="Da ban"/>
+                            <ComboBoxItem Content="An"/>
+                        </ComboBox>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+
+        <!-- Buttons -->
+        <Grid Grid.Row="2" Margin="0,15,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <Button Grid.Column="1" Content="💾 Luu" Click="Save_Click"
+                    Width="120" Height="45" Margin="5"
+                    Background="#27AE60" Foreground="White" 
+                    FontSize="14" FontWeight="Bold" Cursor="Hand"/>
+
+            <Button Grid.Column="2" Content="❌ Huy" Click="Cancel_Click"
+                    Width="100" Height="45" Margin="5"
+                    Background="#E74C3C" Foreground="White" 
+                    FontSize="14" FontWeight="Bold" Cursor="Hand"/>
+        </Grid>
+    </Grid>
+</Window>

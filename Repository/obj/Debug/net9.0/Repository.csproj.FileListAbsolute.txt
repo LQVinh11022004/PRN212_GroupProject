@@ -7,6 +7,7 @@ D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\Repository.GeneratedMSBuildEd
 D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\Repository.AssemblyInfoInputs.cache
 D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\Repository.AssemblyInfo.cs
 D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\Repository.csproj.CoreCompileInputs.cache
+D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\Repository.sourcelink.json
 D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\Repository.dll
 D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\refint\Repository.dll
 D:\PRN212_GroupProject\Repository\obj\Debug\net9.0\Repository.pdb
